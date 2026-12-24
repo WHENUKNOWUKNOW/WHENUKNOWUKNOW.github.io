@@ -1,5 +1,5 @@
-![Steg](Steg.png)
+![Steg](Pranumat.png)
 
 Merry Christmas
 
-![Steg](Steg.png)
+![Steg](Pranumat.png)
